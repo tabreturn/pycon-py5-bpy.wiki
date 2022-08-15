@@ -19,7 +19,7 @@
 # part #2: bpy (10 min) -- taylor
 
 1. very brief intro to what blender is and what bpy does
-2. inspirational work (https://ylegall.github.io/)
+2. inspirational work (https://gfycat.com/@selonus)
 3. brief overview of the blender console and scripting workspace using [01_bpy_intro.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/01_bpy_intro.py)
 4. coding an animated fxapes using [02_wavy_apes.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/02_wavy_apes.py)
 5. shifting that code to an external editor using [03_external_editor.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/03_external_editor.py) (thonny?)
