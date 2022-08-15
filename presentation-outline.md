@@ -14,7 +14,7 @@
 3. converting that code to [02_imported_mode.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/02_imported_mode.py)
 3. converting that code to [03_static_mode.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/03_static_mode.py)
 4. show off advanced example [04_digital_aquatics.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/04_digital_aquatics.py)
-5. converting fxape to [plot.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/05_plot.py) and [multicolor_plot.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/06_multicolor_plot.py)
+5. converting fxape to [05_plot.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/05_plot.py) and [06_multicolor_plot.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/06_multicolor_plot.py)
 
 # part #2: bpy (10 min) -- taylor
 
