@@ -11,10 +11,10 @@
 
 1. opening thonny and installing py5mode
 2. generating an fxape (like, stick-man-style version) starting with [01_module_mode.py](https://github.com/tabreturn/pycon-py5-bpy/tree/main/part_01_examples_py5/01_module_mode.py)
-3. converting that code to [02_imported_mode.py](https://github.com/tabreturn/pycon-py5-bpy/tree/main/part_01_examples_py/02_imported_mode.py)
-3. converting that code to [03_static_mode.py](https://github.com/tabreturn/pycon-py5-bpy/tree/main/part_01_examples_py5/03_static_mode.py)
-4. show off advanced example [04_digital_aquatics.py](https://github.com/tabreturn/pycon-py5-bpy/tree/main/part_01_examples_py/04_digital_aquatics.py)
-5. converting fxape to [plot.py](https://github.com/tabreturn/pycon-py5-bpy/tree/main/part_01_examples_py/04_digital_aquatics.py) and [multicolor_plot.py](https://github.com/tabreturn/pycon-py5-bpy/tree/main/part_01_examples_py/06_multicolor_plot.py)
+3. converting that code to [02_imported_mode.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/02_imported_mode.py)
+3. converting that code to [03_static_mode.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/03_static_mode.py)
+4. show off advanced example [04_digital_aquatics.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/04_digital_aquatics.py)
+5. converting fxape to [plot.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/05_plot.py) and [multicolor_plot.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_01_examples_py5/06_multicolor_plot.py)
 
 # part #2: bpy (10 min) -- taylor
 
