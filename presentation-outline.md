@@ -19,9 +19,10 @@
 # part #2: bpy (10 min) -- taylor
 
 1. very brief intro to what blender is and what bpy does
-2. brief overview of the blender console and scripting workspace following [part_02_examples_bpy, script 01](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/01_bpy_intro.py)
-3. coding an animated fxape following [part_02_examples_bpy, script 02](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/02_wavy_apes.py)
-4. preparing 'non-fungible' plot (using freestyle and external editor) following [part_02_examples_bpy, script 03 to 04](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/03_plot.py)
+2. brief overview of the blender console and scripting workspace using [01_bpy_intro.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/01_bpy_intro.py)
+3. coding an animated fxapes using [02_wavy_apes.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/02_wavy_apes.py)
+4. shifting that code to an external editor using [03_external_editor.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/03_external_editor.py)
+4. converting that code to [04_plot.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/04_plot.py)
 5. inspirational work (https://ylegall.github.io/)
 
 # questions (5 min)
