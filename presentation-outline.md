@@ -1,13 +1,13 @@
-# intro (5 min) -- tristan, with taylor to cover select slides / his bio?
+# intro (8 min) -- tristan, with taylor to cover select slides / his bio?
 
 1. introduce presenters
 2. very brief intro to- and definition of generative art
-3. a super-scant, subjective history of the development of the field (that's too broad to review fully; so, just my experience)
+3. a super-scant, subjective history of the development of the field (that's too broad to review fully, so just my experience)
 4. very brief into to processing, and brief overview of python-processing tools
 5. discuss n.f.t (fxape, showing source code) and plotter examples, because those are quite topical right now
-6. resources (for this presentation and the tools covered in it)
+6. resources (for this presentation and the tools we cover)
 
-# part #1: py5 (10 min) -- tristan
+# part #1: py5 (8 min) -- tristan
 
 1. opening thonny and installing py5mode
 2. generating an fxape (like, stick-man-style version) starting with [01_module_mode.py](https://github.com/tabreturn/pycon-py5-bpy/tree/main/part_01_examples_py5/01_module_mode.py)
@@ -25,4 +25,4 @@
 5. shifting that code to an external editor using [03_external_editor.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/03_external_editor.py) (thonny?)
 6. using that code to plot [04_plot.py](https://github.com/tabreturn/pycon-py5-bpy/blob/main/part_02_examples_bpy/04_plot.py)
 
-# questions (5 min)
+# questions (4 min)
