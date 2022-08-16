@@ -5,7 +5,7 @@
 3. a super-scant, subjective history of the development of the field  
    (that's too broad to review fully, so just our experience of it)
 4. very brief into to processing, and brief overview of python-processing tools
-5. discuss n.f.t (fxape, showing source code) and plotter examples, because those are quite topical right now
+5. discuss n.f.t (fxape, showing source code) and plotter examples (because topical right now)
 6. resources (for this presentation and the tools we cover)
 
 # part #1: py5 (8 min) -- tristan
